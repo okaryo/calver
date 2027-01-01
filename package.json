@@ -15,11 +15,11 @@
     "typecheck": "tsc --noEmit"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.5.4",
-    "@types/node": "^24.13.3",
-    "@vercel/ncc": "^0.44.1",
-    "typescript": "^7.0.2",
-    "vitest": "^4.1.10"
+    "@biomejs/biome": "^2.6.11",
+    "@types/node": "^24.19.5",
+    "@vercel/ncc": "^0.45.1",
+    "typescript": "^7.1.2",
+    "vitest": "^4.1.12"
   },
   "dependencies": {
     "@actions/core": "^3.0.1",
